@@ -2,7 +2,7 @@ terraform {
   required_providers {
     azurerm = {
       source  = "hashicorp/azurerm"
-      version = "~> 4.0" # Specifies the AzureRM provider version family
+      version = "~> 5.0" # Specifies the AzureRM provider version family
     }
   }
 }
