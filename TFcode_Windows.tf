@@ -4,6 +4,12 @@ resource "azurerm_resource_group" "rg2" {
   
 }
 
+variable "vm_password" {
+  type = string
+  sensitive = true
+  
+}
+
 resource "azurerm_virtual_network" "VNET" {
   name = "windows-vnet"
   location = azurerm_resource_group.rg2.location
