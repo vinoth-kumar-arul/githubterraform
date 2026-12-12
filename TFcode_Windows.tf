@@ -1,3 +1,5 @@
+# One Windows VM with Public IP address
+
 resource "azurerm_resource_group" "rg2" {
   name = "windows-rg"
   location = "south india"
